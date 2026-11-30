@@ -1,18 +1,18 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis minScale="100000000" maxScale="0" simplifyAlgorithm="0" simplifyMaxScale="1" simplifyLocal="1" autoRefreshMode="Disabled" hasScaleBasedVisibilityFlag="0" simplifyDrawingTol="1" symbologyReferenceScale="-1" labelsEnabled="0" readOnly="0" styleCategories="AllStyleCategories" version="3.44.15-Solothurn" simplifyDrawingHints="1" autoRefreshTime="0">
+<qgis autoRefreshMode="Disabled" labelsEnabled="0" simplifyAlgorithm="0" readOnly="0" symbologyReferenceScale="-1" version="3.44.15-Solothurn" minScale="100000000" simplifyDrawingTol="1" hasScaleBasedVisibilityFlag="0" styleCategories="AllStyleCategories" simplifyDrawingHints="1" simplifyMaxScale="1" autoRefreshTime="0" simplifyLocal="1" maxScale="0">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
     <Searchable>1</Searchable>
     <Private>0</Private>
   </flags>
-  <temporal startField="" startExpression="" durationField="fid" limitMode="0" enabled="0" endExpression="" accumulate="0" endField="" durationUnit="min" fixedDuration="0" mode="0">
+  <temporal endField="" startExpression="" startField="" limitMode="0" accumulate="0" enabled="0" mode="0" fixedDuration="0" durationUnit="min" endExpression="" durationField="fid">
     <fixedRange>
       <start></start>
       <end></end>
     </fixedRange>
   </temporal>
-  <elevation clamping="Relative" symbology="Line" respectLayerSymbol="1" zoffset="0" binding="Centroid" zscale="1" extrusion="0" showMarkerSymbolInSurfacePlots="0" extrusionEnabled="0" type="IndividualFeatures" customToleranceEnabled="0">
+  <elevation clamping="Relative" extrusionEnabled="0" symbology="Line" showMarkerSymbolInSurfacePlots="0" zoffset="0" zscale="1" customToleranceEnabled="0" binding="Centroid" type="IndividualFeatures" extrusion="0" respectLayerSymbol="1">
     <data-defined-properties>
       <Option type="Map">
         <Option value="" type="QString" name="name"/>
@@ -21,7 +21,7 @@
       </Option>
     </data-defined-properties>
     <profileLineSymbol>
-      <symbol alpha="1" force_rhr="0" frame_rate="10" clip_to_extent="1" is_animated="0" type="line" name="">
+      <symbol is_animated="0" alpha="1" clip_to_extent="1" frame_rate="10" type="line" force_rhr="0" name="">
         <data_defined_properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -29,7 +29,7 @@
             <Option value="collection" type="QString" name="type"/>
           </Option>
         </data_defined_properties>
-        <layer locked="0" id="{c3ab6846-d769-40ee-afd1-49840140375e}" enabled="1" pass="0" class="SimpleLine">
+        <layer pass="0" class="SimpleLine" enabled="1" locked="0" id="{c3ab6846-d769-40ee-afd1-49840140375e}">
           <Option type="Map">
             <Option value="0" type="QString" name="align_dash_pattern"/>
             <Option value="square" type="QString" name="capstyle"/>
@@ -70,7 +70,7 @@
       </symbol>
     </profileLineSymbol>
     <profileFillSymbol>
-      <symbol alpha="1" force_rhr="0" frame_rate="10" clip_to_extent="1" is_animated="0" type="fill" name="">
+      <symbol is_animated="0" alpha="1" clip_to_extent="1" frame_rate="10" type="fill" force_rhr="0" name="">
         <data_defined_properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -78,7 +78,7 @@
             <Option value="collection" type="QString" name="type"/>
           </Option>
         </data_defined_properties>
-        <layer locked="0" id="{8d93f540-85ec-49f7-a307-599e78932506}" enabled="1" pass="0" class="SimpleFill">
+        <layer pass="0" class="SimpleFill" enabled="1" locked="0" id="{8d93f540-85ec-49f7-a307-599e78932506}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
             <Option value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" type="QString" name="color"/>
@@ -103,7 +103,7 @@
       </symbol>
     </profileFillSymbol>
     <profileMarkerSymbol>
-      <symbol alpha="1" force_rhr="0" frame_rate="10" clip_to_extent="1" is_animated="0" type="marker" name="">
+      <symbol is_animated="0" alpha="1" clip_to_extent="1" frame_rate="10" type="marker" force_rhr="0" name="">
         <data_defined_properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -111,7 +111,7 @@
             <Option value="collection" type="QString" name="type"/>
           </Option>
         </data_defined_properties>
-        <layer locked="0" id="{6617f4b2-b02d-4a65-9e92-b481eaccbc62}" enabled="1" pass="0" class="SimpleMarker">
+        <layer pass="0" class="SimpleMarker" enabled="1" locked="0" id="{6617f4b2-b02d-4a65-9e92-b481eaccbc62}">
           <Option type="Map">
             <Option value="0" type="QString" name="angle"/>
             <Option value="square" type="QString" name="cap_style"/>
@@ -144,9 +144,9 @@
       </symbol>
     </profileMarkerSymbol>
   </elevation>
-  <renderer-v2 enableorderby="0" forceraster="0" type="singleSymbol" symbollevels="0" referencescale="-1">
+  <renderer-v2 forceraster="0" enableorderby="0" symbollevels="0" type="singleSymbol" referencescale="-1">
     <symbols>
-      <symbol alpha="1" force_rhr="0" frame_rate="10" clip_to_extent="1" is_animated="0" type="line" name="0">
+      <symbol is_animated="0" alpha="1" clip_to_extent="1" frame_rate="10" type="line" force_rhr="0" name="0">
         <data_defined_properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -154,7 +154,7 @@
             <Option value="collection" type="QString" name="type"/>
           </Option>
         </data_defined_properties>
-        <layer locked="0" id="{b6e39418-ffd3-4852-8ef4-100e31feb0bd}" enabled="1" pass="0" class="SimpleLine">
+        <layer pass="0" class="SimpleLine" enabled="1" locked="0" id="{b6e39418-ffd3-4852-8ef4-100e31feb0bd}">
           <Option type="Map">
             <Option value="0" type="QString" name="align_dash_pattern"/>
             <Option value="square" type="QString" name="capstyle"/>
@@ -207,7 +207,7 @@
   <selection mode="Default">
     <selectionColor invalid="1"/>
     <selectionSymbol>
-      <symbol alpha="1" force_rhr="0" frame_rate="10" clip_to_extent="1" is_animated="0" type="line" name="">
+      <symbol is_animated="0" alpha="1" clip_to_extent="1" frame_rate="10" type="line" force_rhr="0" name="">
         <data_defined_properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -215,7 +215,7 @@
             <Option value="collection" type="QString" name="type"/>
           </Option>
         </data_defined_properties>
-        <layer locked="0" id="{615a0b2f-1390-456c-a53c-df6d913c7cce}" enabled="1" pass="0" class="SimpleLine">
+        <layer pass="0" class="SimpleLine" enabled="1" locked="0" id="{615a0b2f-1390-456c-a53c-df6d913c7cce}">
           <Option type="Map">
             <Option value="0" type="QString" name="align_dash_pattern"/>
             <Option value="square" type="QString" name="capstyle"/>
@@ -266,6 +266,7 @@
       <Option value="false" type="bool" name="qgis2web/Visible"/>
       <Option value="inline label - visible with data" type="QString" name="qgis2web/popup/CATEGORIA"/>
       <Option value="inline label - visible with data" type="QString" name="qgis2web/popup/EXTENSAO"/>
+      <Option value="no label" type="QString" name="qgis2web/popup/EXTENSAO_KM"/>
       <Option value="inline label - visible with data" type="QString" name="qgis2web/popup/Extensao_km"/>
       <Option value="inline label - visible with data" type="QString" name="qgis2web/popup/JUDISDICAO"/>
       <Option value="inline label - visible with data" type="QString" name="qgis2web/popup/NOME"/>
@@ -333,13 +334,6 @@
         </config>
       </editWidget>
     </field>
-    <field configurationFlags="NoFlag" name="EXTENSAO">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
     <field configurationFlags="NoFlag" name="NOME">
       <editWidget type="">
         <config>
@@ -354,17 +348,24 @@
         </config>
       </editWidget>
     </field>
+    <field configurationFlags="NoFlag" name="EXTENSAO_KM">
+      <editWidget type="">
+        <config>
+          <Option/>
+        </config>
+      </editWidget>
+    </field>
   </fieldConfiguration>
   <aliases>
-    <alias index="0" name="" field="fid"/>
-    <alias index="1" name="" field="TIPO_VIA"/>
-    <alias index="2" name="" field="JUDISDICAO"/>
-    <alias index="3" name="" field="REVESTIMENTO"/>
-    <alias index="4" name="" field="NUM_PISTAS"/>
-    <alias index="5" name="" field="NUM_FAIXAS"/>
-    <alias index="6" name="" field="EXTENSAO"/>
-    <alias index="7" name="" field="NOME"/>
-    <alias index="8" name="" field="CATEGORIA"/>
+    <alias index="0" field="fid" name=""/>
+    <alias index="1" field="TIPO_VIA" name=""/>
+    <alias index="2" field="JUDISDICAO" name=""/>
+    <alias index="3" field="REVESTIMENTO" name=""/>
+    <alias index="4" field="NUM_PISTAS" name=""/>
+    <alias index="5" field="NUM_FAIXAS" name=""/>
+    <alias index="6" field="NOME" name=""/>
+    <alias index="7" field="CATEGORIA" name=""/>
+    <alias index="8" field="EXTENSAO_KM" name=""/>
   </aliases>
   <defaults>
     <default applyOnUpdate="0" expression="" field="fid"/>
@@ -373,20 +374,20 @@
     <default applyOnUpdate="0" expression="" field="REVESTIMENTO"/>
     <default applyOnUpdate="0" expression="" field="NUM_PISTAS"/>
     <default applyOnUpdate="0" expression="" field="NUM_FAIXAS"/>
-    <default applyOnUpdate="0" expression="" field="EXTENSAO"/>
     <default applyOnUpdate="0" expression="" field="NOME"/>
     <default applyOnUpdate="0" expression="" field="CATEGORIA"/>
+    <default applyOnUpdate="0" expression="" field="EXTENSAO_KM"/>
   </defaults>
   <constraints>
-    <constraint notnull_strength="1" exp_strength="0" unique_strength="1" field="fid" constraints="3"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="TIPO_VIA" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="JUDISDICAO" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="REVESTIMENTO" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="NUM_PISTAS" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="NUM_FAIXAS" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="EXTENSAO" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="NOME" constraints="0"/>
-    <constraint notnull_strength="0" exp_strength="0" unique_strength="0" field="CATEGORIA" constraints="0"/>
+    <constraint unique_strength="1" exp_strength="0" constraints="3" notnull_strength="1" field="fid"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="TIPO_VIA"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="JUDISDICAO"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="REVESTIMENTO"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="NUM_PISTAS"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="NUM_FAIXAS"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="NOME"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="CATEGORIA"/>
+    <constraint unique_strength="0" exp_strength="0" constraints="0" notnull_strength="0" field="EXTENSAO_KM"/>
   </constraints>
   <constraintExpressions>
     <constraint desc="" exp="" field="fid"/>
@@ -395,21 +396,26 @@
     <constraint desc="" exp="" field="REVESTIMENTO"/>
     <constraint desc="" exp="" field="NUM_PISTAS"/>
     <constraint desc="" exp="" field="NUM_FAIXAS"/>
-    <constraint desc="" exp="" field="EXTENSAO"/>
     <constraint desc="" exp="" field="NOME"/>
     <constraint desc="" exp="" field="CATEGORIA"/>
+    <constraint desc="" exp="" field="EXTENSAO_KM"/>
   </constraintExpressions>
   <expressionfields/>
   <attributeactions>
-    <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+    <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas"/>
   </attributeactions>
-  <attributetableconfig actionWidgetStyle="dropDown" sortOrder="0" sortExpression="">
+  <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
     <columns>
-      <column width="-1" type="field" name="fid" hidden="0"/>
-      <column width="-1" type="field" name="Name" hidden="0"/>
-      <column width="-1" type="field" name="description" hidden="0"/>
-      <column width="-1" type="field" name="Extensao_km" hidden="0"/>
-      <column width="-1" type="actions" hidden="1"/>
+      <column hidden="0" width="-1" type="field" name="fid"/>
+      <column hidden="0" width="-1" type="field" name="TIPO_VIA"/>
+      <column hidden="0" width="-1" type="field" name="JUDISDICAO"/>
+      <column hidden="0" width="-1" type="field" name="REVESTIMENTO"/>
+      <column hidden="0" width="-1" type="field" name="NUM_PISTAS"/>
+      <column hidden="0" width="-1" type="field" name="NUM_FAIXAS"/>
+      <column hidden="0" width="-1" type="field" name="EXTENSAO"/>
+      <column hidden="0" width="-1" type="field" name="NOME"/>
+      <column hidden="0" width="-1" type="field" name="CATEGORIA"/>
+      <column hidden="1" width="-1" type="actions"/>
     </columns>
   </attributetableconfig>
   <conditionalstyles>
@@ -440,16 +446,16 @@ def my_form_open(diálogo, camada, feição):
   <featformsuppress>0</featformsuppress>
   <editorlayout>generatedlayout</editorlayout>
   <editable>
-    <field editable="1" name="Extensao_km"/>
-    <field editable="1" name="Name"/>
-    <field editable="1" name="description"/>
-    <field editable="1" name="fid"/>
+    <field name="Extensao_km" editable="1"/>
+    <field name="Name" editable="1"/>
+    <field name="description" editable="1"/>
+    <field name="fid" editable="1"/>
   </editable>
   <labelOnTop>
-    <field labelOnTop="0" name="Extensao_km"/>
-    <field labelOnTop="0" name="Name"/>
-    <field labelOnTop="0" name="description"/>
-    <field labelOnTop="0" name="fid"/>
+    <field name="Extensao_km" labelOnTop="0"/>
+    <field name="Name" labelOnTop="0"/>
+    <field name="description" labelOnTop="0"/>
+    <field name="fid" labelOnTop="0"/>
   </labelOnTop>
   <reuseLastValue>
     <field reuseLastValue="0" name="Extensao_km"/>
