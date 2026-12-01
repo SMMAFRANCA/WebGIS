@@ -1,18 +1,18 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis labelsEnabled="0" version="3.44.15-Solothurn" hasScaleBasedVisibilityFlag="0" simplifyMaxScale="1" simplifyAlgorithm="0" simplifyDrawingTol="1" minScale="100000000" autoRefreshTime="0" symbologyReferenceScale="-1" readOnly="0" maxScale="0" styleCategories="AllStyleCategories" autoRefreshMode="Disabled" simplifyLocal="1" simplifyDrawingHints="1">
+<qgis version="3.44.15-Solothurn" styleCategories="AllStyleCategories" autoRefreshMode="Disabled" hasScaleBasedVisibilityFlag="0" maxScale="0" simplifyDrawingTol="1" simplifyAlgorithm="0" autoRefreshTime="0" simplifyDrawingHints="1" readOnly="0" labelsEnabled="0" simplifyLocal="1" simplifyMaxScale="1" symbologyReferenceScale="-1" minScale="100000000">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
     <Searchable>1</Searchable>
     <Private>0</Private>
   </flags>
-  <temporal startField="DATA_CONTRATO" endExpression="" accumulate="0" endField="" enabled="0" mode="0" limitMode="0" durationUnit="min" fixedDuration="0" startExpression="" durationField="fid">
+  <temporal endField="" durationField="fid" accumulate="0" enabled="0" endExpression="" startExpression="" fixedDuration="0" mode="0" limitMode="0" durationUnit="min" startField="DATA_CONTRATO">
     <fixedRange>
       <start></start>
       <end></end>
     </fixedRange>
   </temporal>
-  <elevation zoffset="0" respectLayerSymbol="1" type="IndividualFeatures" extrusion="0" binding="Centroid" zscale="1" symbology="Line" clamping="Relative" showMarkerSymbolInSurfacePlots="0" extrusionEnabled="0" customToleranceEnabled="0">
+  <elevation customToleranceEnabled="0" clamping="Relative" respectLayerSymbol="1" symbology="Line" binding="Centroid" zoffset="0" type="IndividualFeatures" zscale="1" extrusionEnabled="0" extrusion="0" showMarkerSymbolInSurfacePlots="0">
     <data-defined-properties>
       <Option type="Map">
         <Option type="QString" name="name" value=""/>
@@ -21,7 +21,7 @@
       </Option>
     </data-defined-properties>
     <profileLineSymbol>
-      <symbol type="line" name="" alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0">
+      <symbol force_rhr="0" clip_to_extent="1" alpha="1" type="line" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
             <Option type="QString" name="name" value=""/>
@@ -29,7 +29,7 @@
             <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleLine" id="{e763e601-c019-4d37-bbb3-f0c689ab23e6}" enabled="1" pass="0" locked="0">
+        <layer class="SimpleLine" enabled="1" pass="0" locked="0" id="{e763e601-c019-4d37-bbb3-f0c689ab23e6}">
           <Option type="Map">
             <Option type="QString" name="align_dash_pattern" value="0"/>
             <Option type="QString" name="capstyle" value="square"/>
@@ -70,7 +70,7 @@
       </symbol>
     </profileLineSymbol>
     <profileFillSymbol>
-      <symbol type="fill" name="" alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0">
+      <symbol force_rhr="0" clip_to_extent="1" alpha="1" type="fill" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
             <Option type="QString" name="name" value=""/>
@@ -78,7 +78,7 @@
             <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleFill" id="{d2ae85c3-effb-4f4f-8c78-2417e40c142f}" enabled="1" pass="0" locked="0">
+        <layer class="SimpleFill" enabled="1" pass="0" locked="0" id="{d2ae85c3-effb-4f4f-8c78-2417e40c142f}">
           <Option type="Map">
             <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
             <Option type="QString" name="color" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
@@ -103,7 +103,7 @@
       </symbol>
     </profileFillSymbol>
     <profileMarkerSymbol>
-      <symbol type="marker" name="" alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0">
+      <symbol force_rhr="0" clip_to_extent="1" alpha="1" type="marker" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
             <Option type="QString" name="name" value=""/>
@@ -111,7 +111,7 @@
             <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleMarker" id="{19aa3057-6853-4d57-b4ab-53661f0746f9}" enabled="1" pass="0" locked="0">
+        <layer class="SimpleMarker" enabled="1" pass="0" locked="0" id="{19aa3057-6853-4d57-b4ab-53661f0746f9}">
           <Option type="Map">
             <Option type="QString" name="angle" value="0"/>
             <Option type="QString" name="cap_style" value="square"/>
@@ -144,9 +144,9 @@
       </symbol>
     </profileMarkerSymbol>
   </elevation>
-  <renderer-v2 symbollevels="0" type="singleSymbol" forceraster="0" enableorderby="0" referencescale="-1">
+  <renderer-v2 forceraster="0" referencescale="-1" type="singleSymbol" symbollevels="0" enableorderby="0">
     <symbols>
-      <symbol type="fill" name="0" alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0">
+      <symbol force_rhr="0" clip_to_extent="1" alpha="1" type="fill" name="0" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
             <Option type="QString" name="name" value=""/>
@@ -154,7 +154,7 @@
             <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleFill" id="{ca21582b-bfc5-4954-8118-e91f71881eb9}" enabled="1" pass="0" locked="0">
+        <layer class="SimpleFill" enabled="1" pass="0" locked="0" id="{ca21582b-bfc5-4954-8118-e91f71881eb9}">
           <Option type="Map">
             <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
             <Option type="QString" name="color" value="79,200,192,128,hsv:0.48908333333333331,0.60444037537193862,0.78509193560692758,0.50000762951094835"/>
@@ -191,7 +191,7 @@
   <selection mode="Default">
     <selectionColor invalid="1"/>
     <selectionSymbol>
-      <symbol type="fill" name="" alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0">
+      <symbol force_rhr="0" clip_to_extent="1" alpha="1" type="fill" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
             <Option type="QString" name="name" value=""/>
@@ -199,7 +199,7 @@
             <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleFill" id="{f62e990e-705b-4157-9cc6-d55b1f1fea0f}" enabled="1" pass="0" locked="0">
+        <layer class="SimpleFill" enabled="1" pass="0" locked="0" id="{f62e990e-705b-4157-9cc6-d55b1f1fea0f}">
           <Option type="Map">
             <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
             <Option type="QString" name="color" value="0,0,255,255,rgb:0,0,1,1"/>
@@ -277,7 +277,7 @@
       </Option>
     </checkConfiguration>
   </geometryOptions>
-  <legend type="default-vector" showLabelLegend="0"/>
+  <legend showLabelLegend="0" type="default-vector"/>
   <referencedLayers/>
   <referencingLayers/>
   <fieldConfiguration>
@@ -345,59 +345,59 @@
     </field>
   </fieldConfiguration>
   <aliases>
-    <alias name="" field="fid" index="0"/>
-    <alias name="" field="ADOTANTE" index="1"/>
-    <alias name="" field="LOCAL" index="2"/>
-    <alias name="" field="POSSUI_PLACA" index="3"/>
-    <alias name="" field="DATA_CONTRATO" index="4"/>
-    <alias name="" field="BAIRRO" index="5"/>
-    <alias name="" field="AREA_M2" index="6"/>
-    <alias name="" field="RESPONSAVEL" index="7"/>
+    <alias field="fid" index="0" name=""/>
+    <alias field="ADOTANTE" index="1" name=""/>
+    <alias field="LOCAL" index="2" name=""/>
+    <alias field="POSSUI_PLACA" index="3" name=""/>
+    <alias field="DATA_CONTRATO" index="4" name=""/>
+    <alias field="BAIRRO" index="5" name=""/>
+    <alias field="AREA_M2" index="6" name=""/>
+    <alias field="RESPONSAVEL" index="7" name=""/>
   </aliases>
   <defaults>
-    <default applyOnUpdate="0" expression="" field="fid"/>
-    <default applyOnUpdate="0" expression="" field="ADOTANTE"/>
-    <default applyOnUpdate="0" expression="" field="LOCAL"/>
-    <default applyOnUpdate="0" expression="" field="POSSUI_PLACA"/>
-    <default applyOnUpdate="0" expression="" field="DATA_CONTRATO"/>
-    <default applyOnUpdate="0" expression="" field="BAIRRO"/>
-    <default applyOnUpdate="0" expression="" field="AREA_M2"/>
-    <default applyOnUpdate="0" expression="" field="RESPONSAVEL"/>
+    <default field="fid" expression="" applyOnUpdate="0"/>
+    <default field="ADOTANTE" expression="" applyOnUpdate="0"/>
+    <default field="LOCAL" expression="" applyOnUpdate="0"/>
+    <default field="POSSUI_PLACA" expression="" applyOnUpdate="0"/>
+    <default field="DATA_CONTRATO" expression="" applyOnUpdate="0"/>
+    <default field="BAIRRO" expression="" applyOnUpdate="0"/>
+    <default field="AREA_M2" expression="" applyOnUpdate="0"/>
+    <default field="RESPONSAVEL" expression="" applyOnUpdate="0"/>
   </defaults>
   <constraints>
-    <constraint exp_strength="0" constraints="3" unique_strength="1" field="fid" notnull_strength="1"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="ADOTANTE" notnull_strength="0"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="LOCAL" notnull_strength="0"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="POSSUI_PLACA" notnull_strength="0"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="DATA_CONTRATO" notnull_strength="0"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="BAIRRO" notnull_strength="0"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="AREA_M2" notnull_strength="0"/>
-    <constraint exp_strength="0" constraints="0" unique_strength="0" field="RESPONSAVEL" notnull_strength="0"/>
+    <constraint constraints="3" exp_strength="0" field="fid" unique_strength="1" notnull_strength="1"/>
+    <constraint constraints="0" exp_strength="0" field="ADOTANTE" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" exp_strength="0" field="LOCAL" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" exp_strength="0" field="POSSUI_PLACA" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" exp_strength="0" field="DATA_CONTRATO" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" exp_strength="0" field="BAIRRO" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" exp_strength="0" field="AREA_M2" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" exp_strength="0" field="RESPONSAVEL" unique_strength="0" notnull_strength="0"/>
   </constraints>
   <constraintExpressions>
-    <constraint field="fid" exp="" desc=""/>
-    <constraint field="ADOTANTE" exp="" desc=""/>
-    <constraint field="LOCAL" exp="" desc=""/>
-    <constraint field="POSSUI_PLACA" exp="" desc=""/>
-    <constraint field="DATA_CONTRATO" exp="" desc=""/>
-    <constraint field="BAIRRO" exp="" desc=""/>
-    <constraint field="AREA_M2" exp="" desc=""/>
-    <constraint field="RESPONSAVEL" exp="" desc=""/>
+    <constraint desc="" field="fid" exp=""/>
+    <constraint desc="" field="ADOTANTE" exp=""/>
+    <constraint desc="" field="LOCAL" exp=""/>
+    <constraint desc="" field="POSSUI_PLACA" exp=""/>
+    <constraint desc="" field="DATA_CONTRATO" exp=""/>
+    <constraint desc="" field="BAIRRO" exp=""/>
+    <constraint desc="" field="AREA_M2" exp=""/>
+    <constraint desc="" field="RESPONSAVEL" exp=""/>
   </constraintExpressions>
   <expressionfields/>
   <attributeactions>
-    <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+    <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas"/>
   </attributeactions>
-  <attributetableconfig actionWidgetStyle="dropDown" sortOrder="0" sortExpression="&quot;ADOTANTE&quot;">
+  <attributetableconfig sortOrder="1" sortExpression="&quot;DATA_CONTRATO&quot;" actionWidgetStyle="dropDown">
     <columns>
-      <column type="field" width="-1" name="fid" hidden="0"/>
-      <column type="field" width="609" name="ADOTANTE" hidden="0"/>
-      <column type="field" width="414" name="LOCAL" hidden="0"/>
-      <column type="field" width="-1" name="POSSUI_PLACA" hidden="0"/>
-      <column type="field" width="-1" name="DATA_CONTRATO" hidden="0"/>
-      <column type="field" width="-1" name="BAIRRO" hidden="0"/>
-      <column type="field" width="-1" name="RESPONSAVEL" hidden="0"/>
-      <column type="field" width="-1" name="AREA_M2" hidden="0"/>
+      <column type="field" name="fid" width="-1" hidden="0"/>
+      <column type="field" name="ADOTANTE" width="609" hidden="0"/>
+      <column type="field" name="LOCAL" width="414" hidden="0"/>
+      <column type="field" name="POSSUI_PLACA" width="-1" hidden="0"/>
+      <column type="field" name="DATA_CONTRATO" width="-1" hidden="0"/>
+      <column type="field" name="BAIRRO" width="-1" hidden="0"/>
+      <column type="field" name="RESPONSAVEL" width="-1" hidden="0"/>
+      <column type="field" name="AREA_M2" width="-1" hidden="0"/>
       <column type="actions" width="-1" hidden="1"/>
     </columns>
   </attributetableconfig>
@@ -429,48 +429,48 @@ def my_form_open(diálogo, camada, feição):
   <featformsuppress>0</featformsuppress>
   <editorlayout>generatedlayout</editorlayout>
   <editable>
-    <field name="1ª Semana" editable="1"/>
-    <field name="2ª Semana" editable="1"/>
-    <field name="3ª Semana" editable="1"/>
-    <field name="4ª Semana" editable="1"/>
-    <field name="5ª Semana" editable="1"/>
-    <field name="ADOTANTE" editable="1"/>
-    <field name="AREA_M2" editable="1"/>
-    <field name="BAIRRO" editable="1"/>
-    <field name="Bairro" editable="1"/>
-    <field name="Classe" editable="1"/>
-    <field name="Código da Região" editable="1"/>
-    <field name="DATA_CONTRATO" editable="1"/>
-    <field name="LOCAL" editable="1"/>
-    <field name="Nº Cadastro Imobiliário" editable="1"/>
-    <field name="POSSUI_PLACA" editable="1"/>
-    <field name="RESPONSAVEL" editable="1"/>
-    <field name="Terceirização" editable="1"/>
-    <field name="fid" editable="1"/>
-    <field name="m2" editable="1"/>
-    <field name="responsavel" editable="1"/>
+    <field editable="1" name="1ª Semana"/>
+    <field editable="1" name="2ª Semana"/>
+    <field editable="1" name="3ª Semana"/>
+    <field editable="1" name="4ª Semana"/>
+    <field editable="1" name="5ª Semana"/>
+    <field editable="1" name="ADOTANTE"/>
+    <field editable="1" name="AREA_M2"/>
+    <field editable="1" name="BAIRRO"/>
+    <field editable="1" name="Bairro"/>
+    <field editable="1" name="Classe"/>
+    <field editable="1" name="Código da Região"/>
+    <field editable="1" name="DATA_CONTRATO"/>
+    <field editable="1" name="LOCAL"/>
+    <field editable="1" name="Nº Cadastro Imobiliário"/>
+    <field editable="1" name="POSSUI_PLACA"/>
+    <field editable="1" name="RESPONSAVEL"/>
+    <field editable="1" name="Terceirização"/>
+    <field editable="1" name="fid"/>
+    <field editable="1" name="m2"/>
+    <field editable="1" name="responsavel"/>
   </editable>
   <labelOnTop>
-    <field name="1ª Semana" labelOnTop="0"/>
-    <field name="2ª Semana" labelOnTop="0"/>
-    <field name="3ª Semana" labelOnTop="0"/>
-    <field name="4ª Semana" labelOnTop="0"/>
-    <field name="5ª Semana" labelOnTop="0"/>
-    <field name="ADOTANTE" labelOnTop="0"/>
-    <field name="AREA_M2" labelOnTop="0"/>
-    <field name="BAIRRO" labelOnTop="0"/>
-    <field name="Bairro" labelOnTop="0"/>
-    <field name="Classe" labelOnTop="0"/>
-    <field name="Código da Região" labelOnTop="0"/>
-    <field name="DATA_CONTRATO" labelOnTop="0"/>
-    <field name="LOCAL" labelOnTop="0"/>
-    <field name="Nº Cadastro Imobiliário" labelOnTop="0"/>
-    <field name="POSSUI_PLACA" labelOnTop="0"/>
-    <field name="RESPONSAVEL" labelOnTop="0"/>
-    <field name="Terceirização" labelOnTop="0"/>
-    <field name="fid" labelOnTop="0"/>
-    <field name="m2" labelOnTop="0"/>
-    <field name="responsavel" labelOnTop="0"/>
+    <field labelOnTop="0" name="1ª Semana"/>
+    <field labelOnTop="0" name="2ª Semana"/>
+    <field labelOnTop="0" name="3ª Semana"/>
+    <field labelOnTop="0" name="4ª Semana"/>
+    <field labelOnTop="0" name="5ª Semana"/>
+    <field labelOnTop="0" name="ADOTANTE"/>
+    <field labelOnTop="0" name="AREA_M2"/>
+    <field labelOnTop="0" name="BAIRRO"/>
+    <field labelOnTop="0" name="Bairro"/>
+    <field labelOnTop="0" name="Classe"/>
+    <field labelOnTop="0" name="Código da Região"/>
+    <field labelOnTop="0" name="DATA_CONTRATO"/>
+    <field labelOnTop="0" name="LOCAL"/>
+    <field labelOnTop="0" name="Nº Cadastro Imobiliário"/>
+    <field labelOnTop="0" name="POSSUI_PLACA"/>
+    <field labelOnTop="0" name="RESPONSAVEL"/>
+    <field labelOnTop="0" name="Terceirização"/>
+    <field labelOnTop="0" name="fid"/>
+    <field labelOnTop="0" name="m2"/>
+    <field labelOnTop="0" name="responsavel"/>
   </labelOnTop>
   <reuseLastValue>
     <field name="1ª Semana" reuseLastValue="0"/>
