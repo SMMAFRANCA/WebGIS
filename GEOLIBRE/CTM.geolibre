@@ -141649,7 +141649,7 @@
       "id": "1c93a30f-f14d-4880-8b3e-60d036a9b621",
       "name": "PARCELAMENTO_DO_SOLO",
       "collapsed": true,
-      "visible": true,
+      "visible": false,
       "opacity": 1
     },
     {
