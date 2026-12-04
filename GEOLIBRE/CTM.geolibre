@@ -3,17 +3,17 @@
   "name": "CADASTRO TÉCNICO MULTIFINALITÁRIO",
   "mapView": {
     "center": [
-      -47.34810915000003,
-      -20.59538149704254
+      -47.34810914999832,
+      -20.595381497056465
     ],
-    "zoom": 10.521890381548726,
+    "zoom": 10.521890381548618,
     "bearing": 0,
     "pitch": 0,
     "bbox": [
-      -47.70773074628758,
-      -20.791328488434146,
-      -46.98848755371253,
-      -20.39918236079886
+      -47.70773074628684,
+      -20.791328488450205,
+      -46.988487553711735,
+      -20.39918236081496
     ]
   },
   "basemapStyleUrl": "https://tiles.openfreemap.org/styles/liberty",
@@ -128415,27 +128415,27 @@
       "groupId": "2c2a7795-fbfe-41a7-82e0-1996486ac776"
     },
     {
-      "id": "pmtiles-source-7",
+      "id": "pmtiles-source-8",
       "name": "DECLIVIDADE",
       "type": "pmtiles",
       "source": {
-        "sourceId": "pmtiles-source-7",
+        "sourceId": "pmtiles-source-8",
         "sourceLayers": [
           "DECLIVIDADE"
         ],
         "tileType": "vector",
         "type": "vector",
-        "url": "pmtiles://blob:https://web.geolibre.app/83736b29-36e4-4ee8-8b5f-cb237fca38c2"
+        "url": "pmtiles://https://raw.githubusercontent.com/SMMAFRANCA/WebGIS/main/DECLIVIDADE/DECLIVIDADE/DECLIVIDADE.pmtiles"
       },
-      "sourcePath": "pmtiles://blob:https://web.geolibre.app/83736b29-36e4-4ee8-8b5f-cb237fca38c2",
+      "sourcePath": "pmtiles://https://raw.githubusercontent.com/SMMAFRANCA/WebGIS/main/DECLIVIDADE/DECLIVIDADE/DECLIVIDADE.pmtiles",
       "visible": true,
       "opacity": 0.8,
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#f7edb1",
+        "fillColor": "#f0e8bc",
         "strokeColor": "#ffffff",
-        "strokeWidth": 0,
+        "strokeWidth": 0.1,
         "strokeWidthUnit": "pixels",
         "strokeOpacity": 1,
         "strokeDash": [],
@@ -128568,18 +128568,18 @@
       "metadata": {
         "externalNativeLayer": true,
         "nativeLayerIds": [
-          "pmtiles-source-7-DECLIVIDADE-fill",
-          "pmtiles-source-7-DECLIVIDADE-line",
-          "pmtiles-source-7-DECLIVIDADE-circle"
+          "pmtiles-source-8-DECLIVIDADE-fill",
+          "pmtiles-source-8-DECLIVIDADE-line",
+          "pmtiles-source-8-DECLIVIDADE-circle"
         ],
         "pickable": false,
-        "sourceId": "pmtiles-source-7",
+        "sourceId": "pmtiles-source-8",
         "sourceKind": "pmtiles-url",
         "sourceLayers": [
           "DECLIVIDADE"
         ],
         "tileType": "vector",
-        "controlArchiveId": "pmtiles-source-7",
+        "controlArchiveId": "pmtiles-source-8",
         "geometryType": "polygon",
         "fields": [
           "DECLIV_GRAUS",
@@ -202214,12 +202214,12 @@
       "rasterHueRotate": 0,
       "blendMode": "normal"
     },
-    "pmtiles-source-7": {
+    "pmtiles-source-8": {
       "minZoom": 0,
       "maxZoom": 24,
-      "fillColor": "#f7edb1",
+      "fillColor": "#f0e8bc",
       "strokeColor": "#ffffff",
-      "strokeWidth": 0,
+      "strokeWidth": 0.1,
       "strokeWidthUnit": "pixels",
       "strokeOpacity": 1,
       "strokeDash": [],
