@@ -3,17 +3,17 @@
   "name": "CADASTRO TÉCNICO MULTIFINALITÁRIO",
   "mapView": {
     "center": [
-      -47.34810915000003,
-      -20.59538149704254
+      -47.34426461003068,
+      -20.59260668139909
     ],
-    "zoom": 10.521890381548735,
+    "zoom": 10.415954585884489,
     "bearing": 0,
     "pitch": 0,
     "bbox": [
-      -47.70773074628784,
-      -20.791328488434246,
-      -46.988487553712844,
-      -20.399182360799017
+      -47.70272312126548,
+      -20.80347677364287,
+      -46.98580609879801,
+      -20.381444590123266
     ]
   },
   "basemapStyleUrl": "https://tiles.openfreemap.org/styles/liberty",
@@ -60084,6 +60084,201 @@
         ]
       },
       "sourcePath": "https://raw.githubusercontent.com/SMMAFRANCA/WebGIS/main/PARCELAMENTO_DO_SOLO/VILLA_PUCCI/VILLA_PUCCI.parquet",
+      "groupId": "1c93a30f-f14d-4880-8b3e-60d036a9b621"
+    },
+    {
+      "id": "pmtiles-source-14",
+      "name": "PARQUE_FLORA",
+      "type": "pmtiles",
+      "source": {
+        "sourceId": "pmtiles-source-14",
+        "sourceLayers": [
+          "PARQUE_FLORA"
+        ],
+        "tileType": "vector",
+        "type": "vector",
+        "url": "pmtiles://https://raw.githubusercontent.com/SMMAFRANCA/WebGIS/main/PARCELAMENTO_DO_SOLO/PARQUE_FLORA/PARQUE_FLORA.pmtiles"
+      },
+      "sourcePath": "pmtiles://https://raw.githubusercontent.com/SMMAFRANCA/WebGIS/main/PARCELAMENTO_DO_SOLO/PARQUE_FLORA/PARQUE_FLORA.pmtiles",
+      "visible": true,
+      "opacity": 0.8,
+      "style": {
+        "minZoom": 0,
+        "maxZoom": 24,
+        "fillColor": "#b23434",
+        "strokeColor": "#ffffff",
+        "strokeWidth": 2,
+        "strokeWidthUnit": "pixels",
+        "strokeOpacity": 1,
+        "strokeDash": [],
+        "strokeBlur": 0,
+        "fillOpacity": 1,
+        "circleRadius": 6,
+        "textColor": "#111827",
+        "textHaloColor": "#ffffff",
+        "textHaloWidth": 2,
+        "textSize": 16,
+        "labels": {
+          "enabled": false,
+          "field": "",
+          "expression": "",
+          "placement": "point",
+          "lineGap": false,
+          "lineGapPadding": 3,
+          "lineSpacing": 250,
+          "onePerPolygon": true,
+          "size": 13,
+          "color": "#111827",
+          "haloColor": "#ffffff",
+          "haloWidth": 1.5,
+          "minZoom": 0,
+          "maxZoom": 24,
+          "allowOverlap": false,
+          "anchor": "center",
+          "offsetX": 0,
+          "offsetY": 0,
+          "rotation": 0,
+          "maxWidth": 10,
+          "transform": "none",
+          "numberFormatEnabled": false,
+          "numberDecimals": 0,
+          "numberLocale": "",
+          "dedupe": "off",
+          "sizeExpression": "",
+          "colorExpression": "",
+          "opacityExpression": "",
+          "visibilityExpression": "",
+          "priorityExpression": ""
+        },
+        "extrusionEnabled": false,
+        "extrusionColor": "#3b82f6",
+        "extrusionOpacity": 0.8,
+        "extrusionHeightProperty": "height",
+        "extrusionHeightScale": 1,
+        "extrusionBase": 0,
+        "extrusionBaseProperty": "",
+        "extrusionBaseScale": 1,
+        "extrusionFloorHeight": 0,
+        "extrusionAdvancedStyleEnabled": false,
+        "extrusionColorExpression": "",
+        "extrusionHeightExpression": "",
+        "extrusionBaseExpression": "",
+        "elevation3dEnabled": false,
+        "elevation3dVerticalScale": 1,
+        "elevation3dOffset": 0,
+        "vectorStyleMode": "categorized",
+        "vectorStyleProperty": "CLASSE",
+        "vectorStyleClassCount": 10,
+        "vectorStyleColorRamp": "viridis",
+        "vectorStyleClassificationScheme": "top-values",
+        "vectorStyleStops": [
+          {
+            "value": "LOTES",
+            "color": "#bcaba7"
+          },
+          {
+            "value": "AREA VERDE",
+            "color": "#0a411c"
+          },
+          {
+            "value": "AREA INSTITUCIONAL",
+            "color": "#64503d"
+          },
+          {
+            "value": "APP",
+            "color": "#00bfff"
+          },
+          {
+            "value": "PASSEIO",
+            "color": "#437f56"
+          },
+          {
+            "value": "RUAS",
+            "color": "#525457"
+          },
+          {
+            "value": "VIELA",
+            "color": "#47194c"
+          }
+        ],
+        "vectorStyleExpression": "",
+        "vectorRules": [],
+        "proportionalSizeEnabled": false,
+        "proportionalSizeProperty": "",
+        "proportionalSizeMinValue": 0,
+        "proportionalSizeMaxValue": 100,
+        "proportionalSizeMinRadius": 4,
+        "proportionalSizeMaxRadius": 24,
+        "fillPattern": "none",
+        "fillPatternColor": "#1e40af",
+        "fillPatternSvg": "",
+        "markerEnabled": false,
+        "markerShape": "circle",
+        "markerColor": "#3b82f6",
+        "markerSize": 18,
+        "markerSvg": "",
+        "simpleStyleEnabled": false,
+        "diagramType": "none",
+        "diagramFields": [],
+        "diagramSizeMode": "fixed",
+        "diagramSize": 30,
+        "diagramSizeProperty": "",
+        "diagramMinZoom": 0,
+        "diagramDeclutter": false,
+        "pointRenderer": "single",
+        "heatmapRadius": 30,
+        "heatmapIntensity": 1,
+        "heatmapColorRamp": "turbo",
+        "heatmapWeightProperty": "",
+        "clusterRadius": 50,
+        "clusterMaxZoom": 14,
+        "invertedFillEnabled": false,
+        "lineDecoration": "none",
+        "lineDecorationColor": "",
+        "lineDecorationSize": 12,
+        "lineDecorationSpacing": 80,
+        "geometryGenerator": "none",
+        "geometryGeneratorBufferDistance": 1000,
+        "geometryGeneratorBufferProperty": "",
+        "geometryGeneratorFillColor": "#f59e0b",
+        "geometryGeneratorStrokeColor": "#b45309",
+        "geometryGeneratorStrokeWidth": 2,
+        "geometryGeneratorOpacity": 0.4,
+        "geometryGeneratorCircleRadius": 5,
+        "geometryGeneratorSizeProperty": "",
+        "geometryGeneratorSizeMinValue": 0,
+        "geometryGeneratorSizeMaxValue": 100,
+        "geometryGeneratorSizeMinRadius": 4,
+        "geometryGeneratorSizeMaxRadius": 24,
+        "rasterBrightnessMin": 0,
+        "rasterBrightnessMax": 1,
+        "rasterSaturation": 0,
+        "rasterContrast": 0,
+        "rasterHueRotate": 0,
+        "blendMode": "normal"
+      },
+      "metadata": {
+        "externalNativeLayer": true,
+        "nativeLayerIds": [
+          "pmtiles-source-14-PARQUE_FLORA-fill",
+          "pmtiles-source-14-PARQUE_FLORA-line",
+          "pmtiles-source-14-PARQUE_FLORA-circle"
+        ],
+        "pickable": false,
+        "sourceId": "pmtiles-source-14",
+        "sourceKind": "pmtiles-url",
+        "sourceLayers": [
+          "PARQUE_FLORA"
+        ],
+        "tileType": "vector",
+        "controlArchiveId": "pmtiles-source-14",
+        "geometryType": "polygon",
+        "fields": [
+          "AREA_%",
+          "AREA_M2",
+          "CLASSE"
+        ]
+      },
       "groupId": "1c93a30f-f14d-4880-8b3e-60d036a9b621"
     },
     {
@@ -128885,19 +129080,43 @@
         "elevation3dEnabled": false,
         "elevation3dVerticalScale": 1,
         "elevation3dOffset": 0,
-        "vectorStyleMode": "single",
-        "vectorStyleProperty": "",
-        "vectorStyleClassCount": 5,
-        "vectorStyleColorRamp": "viridis",
-        "vectorStyleClassificationScheme": "equal-interval",
+        "vectorStyleMode": "graduated",
+        "vectorStyleProperty": "DECLIV_GRAUS",
+        "vectorStyleClassCount": 8,
+        "vectorStyleColorRamp": "terrain",
+        "vectorStyleClassificationScheme": "quantile",
         "vectorStyleStops": [
           {
             "value": 0,
-            "color": "#dbeafe"
+            "color": "#333399"
           },
           {
-            "value": 1,
-            "color": "#2563eb"
+            "value": 1.72,
+            "color": "#2695ac"
+          },
+          {
+            "value": 2.86,
+            "color": "#47c58d"
+          },
+          {
+            "value": 3.43,
+            "color": "#89d35a"
+          },
+          {
+            "value": 4.57,
+            "color": "#d8e55a"
+          },
+          {
+            "value": 5.71,
+            "color": "#c3aa57"
+          },
+          {
+            "value": 6.28,
+            "color": "#c1a185"
+          },
+          {
+            "value": 7.97,
+            "color": "#ffffff"
           }
         ],
         "vectorStyleExpression": "",
@@ -141922,7 +142141,7 @@
       "groupId": "33cd7f1a-ec93-4605-9732-e908de671eb5"
     }
   ],
-  "selectedLayerId": "2765fa4a-dc02-48e8-87d9-61060bdb45a5",
+  "selectedLayerId": "pmtiles-source-8",
   "layerGroups": [
     {
       "id": "33cd7f1a-ec93-4605-9732-e908de671eb5",
@@ -173338,6 +173557,161 @@
       "rasterHueRotate": 0,
       "blendMode": "normal"
     },
+    "pmtiles-source-14": {
+      "minZoom": 0,
+      "maxZoom": 24,
+      "fillColor": "#b23434",
+      "strokeColor": "#ffffff",
+      "strokeWidth": 2,
+      "strokeWidthUnit": "pixels",
+      "strokeOpacity": 1,
+      "strokeDash": [],
+      "strokeBlur": 0,
+      "fillOpacity": 1,
+      "circleRadius": 6,
+      "textColor": "#111827",
+      "textHaloColor": "#ffffff",
+      "textHaloWidth": 2,
+      "textSize": 16,
+      "labels": {
+        "enabled": false,
+        "field": "",
+        "expression": "",
+        "placement": "point",
+        "lineGap": false,
+        "lineGapPadding": 3,
+        "lineSpacing": 250,
+        "onePerPolygon": true,
+        "size": 13,
+        "color": "#111827",
+        "haloColor": "#ffffff",
+        "haloWidth": 1.5,
+        "minZoom": 0,
+        "maxZoom": 24,
+        "allowOverlap": false,
+        "anchor": "center",
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "maxWidth": 10,
+        "transform": "none",
+        "numberFormatEnabled": false,
+        "numberDecimals": 0,
+        "numberLocale": "",
+        "dedupe": "off",
+        "sizeExpression": "",
+        "colorExpression": "",
+        "opacityExpression": "",
+        "visibilityExpression": "",
+        "priorityExpression": ""
+      },
+      "extrusionEnabled": false,
+      "extrusionColor": "#3b82f6",
+      "extrusionOpacity": 0.8,
+      "extrusionHeightProperty": "height",
+      "extrusionHeightScale": 1,
+      "extrusionBase": 0,
+      "extrusionBaseProperty": "",
+      "extrusionBaseScale": 1,
+      "extrusionFloorHeight": 0,
+      "extrusionAdvancedStyleEnabled": false,
+      "extrusionColorExpression": "",
+      "extrusionHeightExpression": "",
+      "extrusionBaseExpression": "",
+      "elevation3dEnabled": false,
+      "elevation3dVerticalScale": 1,
+      "elevation3dOffset": 0,
+      "vectorStyleMode": "categorized",
+      "vectorStyleProperty": "CLASSE",
+      "vectorStyleClassCount": 10,
+      "vectorStyleColorRamp": "viridis",
+      "vectorStyleClassificationScheme": "top-values",
+      "vectorStyleStops": [
+        {
+          "value": "LOTES",
+          "color": "#bcaba7"
+        },
+        {
+          "value": "AREA VERDE",
+          "color": "#0a411c"
+        },
+        {
+          "value": "AREA INSTITUCIONAL",
+          "color": "#64503d"
+        },
+        {
+          "value": "APP",
+          "color": "#00bfff"
+        },
+        {
+          "value": "PASSEIO",
+          "color": "#437f56"
+        },
+        {
+          "value": "RUAS",
+          "color": "#525457"
+        },
+        {
+          "value": "VIELA",
+          "color": "#47194c"
+        }
+      ],
+      "vectorStyleExpression": "",
+      "vectorRules": [],
+      "proportionalSizeEnabled": false,
+      "proportionalSizeProperty": "",
+      "proportionalSizeMinValue": 0,
+      "proportionalSizeMaxValue": 100,
+      "proportionalSizeMinRadius": 4,
+      "proportionalSizeMaxRadius": 24,
+      "fillPattern": "none",
+      "fillPatternColor": "#1e40af",
+      "fillPatternSvg": "",
+      "markerEnabled": false,
+      "markerShape": "circle",
+      "markerColor": "#3b82f6",
+      "markerSize": 18,
+      "markerSvg": "",
+      "simpleStyleEnabled": false,
+      "diagramType": "none",
+      "diagramFields": [],
+      "diagramSizeMode": "fixed",
+      "diagramSize": 30,
+      "diagramSizeProperty": "",
+      "diagramMinZoom": 0,
+      "diagramDeclutter": false,
+      "pointRenderer": "single",
+      "heatmapRadius": 30,
+      "heatmapIntensity": 1,
+      "heatmapColorRamp": "turbo",
+      "heatmapWeightProperty": "",
+      "clusterRadius": 50,
+      "clusterMaxZoom": 14,
+      "invertedFillEnabled": false,
+      "lineDecoration": "none",
+      "lineDecorationColor": "",
+      "lineDecorationSize": 12,
+      "lineDecorationSpacing": 80,
+      "geometryGenerator": "none",
+      "geometryGeneratorBufferDistance": 1000,
+      "geometryGeneratorBufferProperty": "",
+      "geometryGeneratorFillColor": "#f59e0b",
+      "geometryGeneratorStrokeColor": "#b45309",
+      "geometryGeneratorStrokeWidth": 2,
+      "geometryGeneratorOpacity": 0.4,
+      "geometryGeneratorCircleRadius": 5,
+      "geometryGeneratorSizeProperty": "",
+      "geometryGeneratorSizeMinValue": 0,
+      "geometryGeneratorSizeMaxValue": 100,
+      "geometryGeneratorSizeMinRadius": 4,
+      "geometryGeneratorSizeMaxRadius": 24,
+      "rasterBrightnessMin": 0,
+      "rasterBrightnessMax": 1,
+      "rasterSaturation": 0,
+      "rasterContrast": 0,
+      "rasterHueRotate": 0,
+      "blendMode": "normal"
+    },
     "6ff8b9f9-fb40-42d6-a178-4817955df58b": {
       "minZoom": 0,
       "maxZoom": 24,
@@ -202836,19 +203210,43 @@
       "elevation3dEnabled": false,
       "elevation3dVerticalScale": 1,
       "elevation3dOffset": 0,
-      "vectorStyleMode": "single",
-      "vectorStyleProperty": "",
-      "vectorStyleClassCount": 5,
-      "vectorStyleColorRamp": "viridis",
-      "vectorStyleClassificationScheme": "equal-interval",
+      "vectorStyleMode": "graduated",
+      "vectorStyleProperty": "DECLIV_GRAUS",
+      "vectorStyleClassCount": 8,
+      "vectorStyleColorRamp": "terrain",
+      "vectorStyleClassificationScheme": "quantile",
       "vectorStyleStops": [
         {
           "value": 0,
-          "color": "#dbeafe"
+          "color": "#333399"
         },
         {
-          "value": 1,
-          "color": "#2563eb"
+          "value": 1.72,
+          "color": "#2695ac"
+        },
+        {
+          "value": 2.86,
+          "color": "#47c58d"
+        },
+        {
+          "value": 3.43,
+          "color": "#89d35a"
+        },
+        {
+          "value": 4.57,
+          "color": "#d8e55a"
+        },
+        {
+          "value": 5.71,
+          "color": "#c3aa57"
+        },
+        {
+          "value": 6.28,
+          "color": "#c1a185"
+        },
+        {
+          "value": 7.97,
+          "color": "#ffffff"
         }
       ],
       "vectorStyleExpression": "",

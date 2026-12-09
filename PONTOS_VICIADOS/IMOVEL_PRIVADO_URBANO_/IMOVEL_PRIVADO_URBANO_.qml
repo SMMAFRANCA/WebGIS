@@ -1,186 +1,186 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis readOnly="0" simplifyMaxScale="1" version="3.44.15-Solothurn" maxScale="0" simplifyDrawingHints="0" autoRefreshMode="Disabled" symbologyReferenceScale="-1" hasScaleBasedVisibilityFlag="0" simplifyAlgorithm="0" autoRefreshTime="0" styleCategories="AllStyleCategories" minScale="100000000" labelsEnabled="0" simplifyDrawingTol="1" simplifyLocal="1">
+<qgis autoRefreshTime="0" labelsEnabled="0" version="3.44.15-Solothurn" styleCategories="AllStyleCategories" autoRefreshMode="Disabled" minScale="100000000" simplifyDrawingHints="0" maxScale="0" symbologyReferenceScale="-1" hasScaleBasedVisibilityFlag="0" simplifyDrawingTol="1" simplifyMaxScale="1" simplifyAlgorithm="0" simplifyLocal="1" readOnly="0">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
     <Searchable>1</Searchable>
     <Private>0</Private>
   </flags>
-  <temporal mode="0" startExpression="" limitMode="0" startField="" durationField="fid" durationUnit="min" accumulate="0" endField="" fixedDuration="0" enabled="0" endExpression="">
+  <temporal startExpression="" endExpression="" fixedDuration="0" durationField="fid" durationUnit="min" accumulate="0" startField="" endField="" enabled="0" limitMode="0" mode="0">
     <fixedRange>
       <start></start>
       <end></end>
     </fixedRange>
   </temporal>
-  <elevation customToleranceEnabled="0" clamping="Relative" symbology="Line" extrusionEnabled="0" extrusion="0" zoffset="0" respectLayerSymbol="1" zscale="1" binding="Centroid" type="IndividualFeatures" showMarkerSymbolInSurfacePlots="0">
+  <elevation extrusionEnabled="0" customToleranceEnabled="0" binding="Centroid" zoffset="0" showMarkerSymbolInSurfacePlots="0" extrusion="0" clamping="Relative" symbology="Line" type="IndividualFeatures" respectLayerSymbol="1" zscale="1">
     <data-defined-properties>
       <Option type="Map">
-        <Option name="name" value="" type="QString"/>
+        <Option value="" name="name" type="QString"/>
         <Option name="properties"/>
-        <Option name="type" value="collection" type="QString"/>
+        <Option value="collection" name="type" type="QString"/>
       </Option>
     </data-defined-properties>
     <profileLineSymbol>
-      <symbol name="" frame_rate="10" alpha="1" is_animated="0" type="line" clip_to_extent="1" force_rhr="0">
+      <symbol name="" alpha="1" force_rhr="0" clip_to_extent="1" frame_rate="10" is_animated="0" type="line">
         <data_defined_properties>
           <Option type="Map">
-            <Option name="name" value="" type="QString"/>
+            <Option value="" name="name" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" value="collection" type="QString"/>
+            <Option value="collection" name="type" type="QString"/>
           </Option>
         </data_defined_properties>
-        <layer id="{dbbefd34-f211-46be-892f-1f4901be1f63}" locked="0" pass="0" class="SimpleLine" enabled="1">
+        <layer id="{dbbefd34-f211-46be-892f-1f4901be1f63}" locked="0" class="SimpleLine" pass="0" enabled="1">
           <Option type="Map">
-            <Option name="align_dash_pattern" value="0" type="QString"/>
-            <Option name="capstyle" value="square" type="QString"/>
-            <Option name="customdash" value="5;2" type="QString"/>
-            <Option name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="customdash_unit" value="MM" type="QString"/>
-            <Option name="dash_pattern_offset" value="0" type="QString"/>
-            <Option name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="dash_pattern_offset_unit" value="MM" type="QString"/>
-            <Option name="draw_inside_polygon" value="0" type="QString"/>
-            <Option name="joinstyle" value="bevel" type="QString"/>
-            <Option name="line_color" value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" type="QString"/>
-            <Option name="line_style" value="solid" type="QString"/>
-            <Option name="line_width" value="0.6" type="QString"/>
-            <Option name="line_width_unit" value="MM" type="QString"/>
-            <Option name="offset" value="0" type="QString"/>
-            <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="offset_unit" value="MM" type="QString"/>
-            <Option name="ring_filter" value="0" type="QString"/>
-            <Option name="trim_distance_end" value="0" type="QString"/>
-            <Option name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="trim_distance_end_unit" value="MM" type="QString"/>
-            <Option name="trim_distance_start" value="0" type="QString"/>
-            <Option name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="trim_distance_start_unit" value="MM" type="QString"/>
-            <Option name="tweak_dash_pattern_on_corners" value="0" type="QString"/>
-            <Option name="use_custom_dash" value="0" type="QString"/>
-            <Option name="width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+            <Option value="0" name="align_dash_pattern" type="QString"/>
+            <Option value="square" name="capstyle" type="QString"/>
+            <Option value="5;2" name="customdash" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale" type="QString"/>
+            <Option value="MM" name="customdash_unit" type="QString"/>
+            <Option value="0" name="dash_pattern_offset" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale" type="QString"/>
+            <Option value="MM" name="dash_pattern_offset_unit" type="QString"/>
+            <Option value="0" name="draw_inside_polygon" type="QString"/>
+            <Option value="bevel" name="joinstyle" type="QString"/>
+            <Option value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" name="line_color" type="QString"/>
+            <Option value="solid" name="line_style" type="QString"/>
+            <Option value="0.6" name="line_width" type="QString"/>
+            <Option value="MM" name="line_width_unit" type="QString"/>
+            <Option value="0" name="offset" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+            <Option value="MM" name="offset_unit" type="QString"/>
+            <Option value="0" name="ring_filter" type="QString"/>
+            <Option value="0" name="trim_distance_end" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale" type="QString"/>
+            <Option value="MM" name="trim_distance_end_unit" type="QString"/>
+            <Option value="0" name="trim_distance_start" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale" type="QString"/>
+            <Option value="MM" name="trim_distance_start_unit" type="QString"/>
+            <Option value="0" name="tweak_dash_pattern_on_corners" type="QString"/>
+            <Option value="0" name="use_custom_dash" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="width_map_unit_scale" type="QString"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option name="name" value="" type="QString"/>
+              <Option value="" name="name" type="QString"/>
               <Option name="properties"/>
-              <Option name="type" value="collection" type="QString"/>
+              <Option value="collection" name="type" type="QString"/>
             </Option>
           </data_defined_properties>
         </layer>
       </symbol>
     </profileLineSymbol>
     <profileFillSymbol>
-      <symbol name="" frame_rate="10" alpha="1" is_animated="0" type="fill" clip_to_extent="1" force_rhr="0">
+      <symbol name="" alpha="1" force_rhr="0" clip_to_extent="1" frame_rate="10" is_animated="0" type="fill">
         <data_defined_properties>
           <Option type="Map">
-            <Option name="name" value="" type="QString"/>
+            <Option value="" name="name" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" value="collection" type="QString"/>
+            <Option value="collection" name="type" type="QString"/>
           </Option>
         </data_defined_properties>
-        <layer id="{b0529ecf-1ff2-4f1e-a913-d267a43c1548}" locked="0" pass="0" class="SimpleFill" enabled="1">
+        <layer id="{b0529ecf-1ff2-4f1e-a913-d267a43c1548}" locked="0" class="SimpleFill" pass="0" enabled="1">
           <Option type="Map">
-            <Option name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="color" value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" type="QString"/>
-            <Option name="joinstyle" value="bevel" type="QString"/>
-            <Option name="offset" value="0,0" type="QString"/>
-            <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="offset_unit" value="MM" type="QString"/>
-            <Option name="outline_color" value="182,113,16,255,rgb:0.7142748,0.4425269,0.0644236,1" type="QString"/>
-            <Option name="outline_style" value="solid" type="QString"/>
-            <Option name="outline_width" value="0.2" type="QString"/>
-            <Option name="outline_width_unit" value="MM" type="QString"/>
-            <Option name="style" value="solid" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+            <Option value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" name="color" type="QString"/>
+            <Option value="bevel" name="joinstyle" type="QString"/>
+            <Option value="0,0" name="offset" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+            <Option value="MM" name="offset_unit" type="QString"/>
+            <Option value="182,113,16,255,rgb:0.7142748,0.4425269,0.0644236,1" name="outline_color" type="QString"/>
+            <Option value="solid" name="outline_style" type="QString"/>
+            <Option value="0.2" name="outline_width" type="QString"/>
+            <Option value="MM" name="outline_width_unit" type="QString"/>
+            <Option value="solid" name="style" type="QString"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option name="name" value="" type="QString"/>
+              <Option value="" name="name" type="QString"/>
               <Option name="properties"/>
-              <Option name="type" value="collection" type="QString"/>
+              <Option value="collection" name="type" type="QString"/>
             </Option>
           </data_defined_properties>
         </layer>
       </symbol>
     </profileFillSymbol>
     <profileMarkerSymbol>
-      <symbol name="" frame_rate="10" alpha="1" is_animated="0" type="marker" clip_to_extent="1" force_rhr="0">
+      <symbol name="" alpha="1" force_rhr="0" clip_to_extent="1" frame_rate="10" is_animated="0" type="marker">
         <data_defined_properties>
           <Option type="Map">
-            <Option name="name" value="" type="QString"/>
+            <Option value="" name="name" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" value="collection" type="QString"/>
+            <Option value="collection" name="type" type="QString"/>
           </Option>
         </data_defined_properties>
-        <layer id="{8a394ed2-b8ab-4765-ad95-18216da74b6b}" locked="0" pass="0" class="SimpleMarker" enabled="1">
+        <layer id="{8a394ed2-b8ab-4765-ad95-18216da74b6b}" locked="0" class="SimpleMarker" pass="0" enabled="1">
           <Option type="Map">
-            <Option name="angle" value="0" type="QString"/>
-            <Option name="cap_style" value="square" type="QString"/>
-            <Option name="color" value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" type="QString"/>
-            <Option name="horizontal_anchor_point" value="1" type="QString"/>
-            <Option name="joinstyle" value="bevel" type="QString"/>
-            <Option name="name" value="diamond" type="QString"/>
-            <Option name="offset" value="0,0" type="QString"/>
-            <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="offset_unit" value="MM" type="QString"/>
-            <Option name="outline_color" value="182,113,16,255,rgb:0.7142748,0.4425269,0.0644236,1" type="QString"/>
-            <Option name="outline_style" value="solid" type="QString"/>
-            <Option name="outline_width" value="0.2" type="QString"/>
-            <Option name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="outline_width_unit" value="MM" type="QString"/>
-            <Option name="scale_method" value="diameter" type="QString"/>
-            <Option name="size" value="3" type="QString"/>
-            <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="size_unit" value="MM" type="QString"/>
-            <Option name="vertical_anchor_point" value="1" type="QString"/>
+            <Option value="0" name="angle" type="QString"/>
+            <Option value="square" name="cap_style" type="QString"/>
+            <Option value="255,158,23,255,rgb:1,0.6196078,0.0901961,1" name="color" type="QString"/>
+            <Option value="1" name="horizontal_anchor_point" type="QString"/>
+            <Option value="bevel" name="joinstyle" type="QString"/>
+            <Option value="diamond" name="name" type="QString"/>
+            <Option value="0,0" name="offset" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+            <Option value="MM" name="offset_unit" type="QString"/>
+            <Option value="182,113,16,255,rgb:0.7142748,0.4425269,0.0644236,1" name="outline_color" type="QString"/>
+            <Option value="solid" name="outline_style" type="QString"/>
+            <Option value="0.2" name="outline_width" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString"/>
+            <Option value="MM" name="outline_width_unit" type="QString"/>
+            <Option value="diameter" name="scale_method" type="QString"/>
+            <Option value="3" name="size" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString"/>
+            <Option value="MM" name="size_unit" type="QString"/>
+            <Option value="1" name="vertical_anchor_point" type="QString"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option name="name" value="" type="QString"/>
+              <Option value="" name="name" type="QString"/>
               <Option name="properties"/>
-              <Option name="type" value="collection" type="QString"/>
+              <Option value="collection" name="type" type="QString"/>
             </Option>
           </data_defined_properties>
         </layer>
       </symbol>
     </profileMarkerSymbol>
   </elevation>
-  <renderer-v2 enableorderby="0" symbollevels="0" forceraster="0" type="singleSymbol" referencescale="-1">
+  <renderer-v2 referencescale="-1" symbollevels="0" enableorderby="0" type="singleSymbol" forceraster="0">
     <symbols>
-      <symbol name="0" frame_rate="10" alpha="1" is_animated="0" type="marker" clip_to_extent="1" force_rhr="0">
+      <symbol name="0" alpha="1" force_rhr="0" clip_to_extent="1" frame_rate="10" is_animated="0" type="marker">
         <data_defined_properties>
           <Option type="Map">
-            <Option name="name" value="" type="QString"/>
+            <Option value="" name="name" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" value="collection" type="QString"/>
+            <Option value="collection" name="type" type="QString"/>
           </Option>
         </data_defined_properties>
-        <layer id="{b5dad6f9-33f7-4da4-b7ab-89352a32378b}" locked="0" pass="0" class="SimpleMarker" enabled="1">
+        <layer id="{b5dad6f9-33f7-4da4-b7ab-89352a32378b}" locked="0" class="SimpleMarker" pass="0" enabled="1">
           <Option type="Map">
-            <Option name="angle" value="180" type="QString"/>
-            <Option name="cap_style" value="square" type="QString"/>
-            <Option name="color" value="216,92,121,255,rgb:0.8470588,0.3607843,0.4745098,1" type="QString"/>
-            <Option name="horizontal_anchor_point" value="1" type="QString"/>
-            <Option name="joinstyle" value="bevel" type="QString"/>
-            <Option name="name" value="circle" type="QString"/>
-            <Option name="offset" value="0,0" type="QString"/>
-            <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="offset_unit" value="MM" type="QString"/>
-            <Option name="outline_color" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString"/>
-            <Option name="outline_style" value="solid" type="QString"/>
-            <Option name="outline_width" value="0.4" type="QString"/>
-            <Option name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="outline_width_unit" value="MM" type="QString"/>
-            <Option name="scale_method" value="diameter" type="QString"/>
-            <Option name="size" value="4" type="QString"/>
-            <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="size_unit" value="MM" type="QString"/>
-            <Option name="vertical_anchor_point" value="1" type="QString"/>
+            <Option value="180" name="angle" type="QString"/>
+            <Option value="square" name="cap_style" type="QString"/>
+            <Option value="216,92,121,255,rgb:0.8470588,0.3607843,0.4745098,1" name="color" type="QString"/>
+            <Option value="1" name="horizontal_anchor_point" type="QString"/>
+            <Option value="bevel" name="joinstyle" type="QString"/>
+            <Option value="circle" name="name" type="QString"/>
+            <Option value="0,0" name="offset" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+            <Option value="MM" name="offset_unit" type="QString"/>
+            <Option value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" name="outline_color" type="QString"/>
+            <Option value="solid" name="outline_style" type="QString"/>
+            <Option value="0.4" name="outline_width" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString"/>
+            <Option value="MM" name="outline_width_unit" type="QString"/>
+            <Option value="diameter" name="scale_method" type="QString"/>
+            <Option value="4" name="size" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString"/>
+            <Option value="MM" name="size_unit" type="QString"/>
+            <Option value="1" name="vertical_anchor_point" type="QString"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option name="name" value="" type="QString"/>
+              <Option value="" name="name" type="QString"/>
               <Option name="properties"/>
-              <Option name="type" value="collection" type="QString"/>
+              <Option value="collection" name="type" type="QString"/>
             </Option>
           </data_defined_properties>
         </layer>
@@ -190,50 +190,50 @@
     <sizescale/>
     <data-defined-properties>
       <Option type="Map">
-        <Option name="name" value="" type="QString"/>
+        <Option value="" name="name" type="QString"/>
         <Option name="properties"/>
-        <Option name="type" value="collection" type="QString"/>
+        <Option value="collection" name="type" type="QString"/>
       </Option>
     </data-defined-properties>
   </renderer-v2>
   <selection mode="Default">
     <selectionColor invalid="1"/>
     <selectionSymbol>
-      <symbol name="" frame_rate="10" alpha="1" is_animated="0" type="marker" clip_to_extent="1" force_rhr="0">
+      <symbol name="" alpha="1" force_rhr="0" clip_to_extent="1" frame_rate="10" is_animated="0" type="marker">
         <data_defined_properties>
           <Option type="Map">
-            <Option name="name" value="" type="QString"/>
+            <Option value="" name="name" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" value="collection" type="QString"/>
+            <Option value="collection" name="type" type="QString"/>
           </Option>
         </data_defined_properties>
-        <layer id="{4e3a1242-bd8a-4fb7-b520-1dab67844f72}" locked="0" pass="0" class="SimpleMarker" enabled="1">
+        <layer id="{4e3a1242-bd8a-4fb7-b520-1dab67844f72}" locked="0" class="SimpleMarker" pass="0" enabled="1">
           <Option type="Map">
-            <Option name="angle" value="0" type="QString"/>
-            <Option name="cap_style" value="square" type="QString"/>
-            <Option name="color" value="255,0,0,255,rgb:1,0,0,1" type="QString"/>
-            <Option name="horizontal_anchor_point" value="1" type="QString"/>
-            <Option name="joinstyle" value="bevel" type="QString"/>
-            <Option name="name" value="circle" type="QString"/>
-            <Option name="offset" value="0,0" type="QString"/>
-            <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="offset_unit" value="MM" type="QString"/>
-            <Option name="outline_color" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString"/>
-            <Option name="outline_style" value="solid" type="QString"/>
-            <Option name="outline_width" value="0" type="QString"/>
-            <Option name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="outline_width_unit" value="MM" type="QString"/>
-            <Option name="scale_method" value="diameter" type="QString"/>
-            <Option name="size" value="2" type="QString"/>
-            <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
-            <Option name="size_unit" value="MM" type="QString"/>
-            <Option name="vertical_anchor_point" value="1" type="QString"/>
+            <Option value="0" name="angle" type="QString"/>
+            <Option value="square" name="cap_style" type="QString"/>
+            <Option value="255,0,0,255,rgb:1,0,0,1" name="color" type="QString"/>
+            <Option value="1" name="horizontal_anchor_point" type="QString"/>
+            <Option value="bevel" name="joinstyle" type="QString"/>
+            <Option value="circle" name="name" type="QString"/>
+            <Option value="0,0" name="offset" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+            <Option value="MM" name="offset_unit" type="QString"/>
+            <Option value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" name="outline_color" type="QString"/>
+            <Option value="solid" name="outline_style" type="QString"/>
+            <Option value="0" name="outline_width" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString"/>
+            <Option value="MM" name="outline_width_unit" type="QString"/>
+            <Option value="diameter" name="scale_method" type="QString"/>
+            <Option value="2" name="size" type="QString"/>
+            <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString"/>
+            <Option value="MM" name="size_unit" type="QString"/>
+            <Option value="1" name="vertical_anchor_point" type="QString"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option name="name" value="" type="QString"/>
+              <Option value="" name="name" type="QString"/>
               <Option name="properties"/>
-              <Option name="type" value="collection" type="QString"/>
+              <Option value="collection" name="type" type="QString"/>
             </Option>
           </data_defined_properties>
         </layer>
@@ -244,53 +244,55 @@
     <Option type="Map">
       <Option name="dualview/previewExpressions" type="List">
         <Option value="COALESCE( &quot;BAIRRO&quot;, '&lt;NULL>' )" type="QString"/>
-        <Option type="invalid"/>
+        <Option value="" type="QString"/>
+        <Option value="COALESCE( &quot;BAIRRO&quot;, '&lt;NULL>' )" type="QString"/>
+        <Option value="" type="QString"/>
         <Option value="COALESCE( &quot;BAIRRO&quot;, '&lt;NULL>' )" type="QString"/>
         <Option value="COALESCE( &quot;BAIRRO&quot;, '&lt;NULL>' )" type="QString"/>
-        <Option type="invalid"/>
+        <Option value="" type="QString"/>
         <Option value="COALESCE( &quot;BAIRRO&quot;, '&lt;NULL>' )" type="QString"/>
         <Option type="invalid"/>
       </Option>
-      <Option name="embeddedWidgets/count" value="0" type="int"/>
-      <Option name="qgis2web/Interactive" value="true" type="bool"/>
-      <Option name="qgis2web/Visible" value="false" type="bool"/>
-      <Option name="qgis2web/popup/BAIRRO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/CADASTRO IMOBILIÁRIO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/CADASTRO_IMOBILIARIO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/CLASSIFICACAO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/CLASSIFICAÇÃO DO IMÓVEL" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/COORDENADA_X" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/COORDENADA_Y" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/DATA_INCLUSAO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/FREQUÊNCIA DE LIMPEZA" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/LATITUDE" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/LICITACAO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/LOGRADOURO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/LONGITUDE" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/LOTE" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/NOME" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/ORCAMENTO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/OUTROS_PROCESSOS" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/PROCESSO" value="inline label - always visible" type="QString"/>
-      <Option name="qgis2web/popup/PROCESSO_MP" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/PROCESSO_SEINFRA" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/PROCESSO_SMS" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/PROCESSO_SMSEG" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/PROJETO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/QUADRA" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/REGIAO" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/RUA" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/SECRETARIA" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/STATUS" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/coordenada_x" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/coordenada_y" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/data_inclusao" value="hidden field" type="QString"/>
-      <Option name="qgis2web/popup/fid" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/outros_processos" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/processo_mp" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/processo_seinfra" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/processo_sms" value="inline label - visible with data" type="QString"/>
-      <Option name="qgis2web/popup/processo_smseg" value="inline label - visible with data" type="QString"/>
+      <Option value="0" name="embeddedWidgets/count" type="int"/>
+      <Option value="true" name="qgis2web/Interactive" type="bool"/>
+      <Option value="false" name="qgis2web/Visible" type="bool"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/BAIRRO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/CADASTRO IMOBILIÁRIO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/CADASTRO_IMOBILIARIO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/CLASSIFICACAO" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/CLASSIFICAÇÃO DO IMÓVEL" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/COORDENADA_X" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/COORDENADA_Y" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/DATA_INCLUSAO" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/FREQUÊNCIA DE LIMPEZA" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/LATITUDE" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/LICITACAO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/LOGRADOURO" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/LONGITUDE" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/LOTE" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/NOME" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/ORCAMENTO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/OUTROS_PROCESSOS" type="QString"/>
+      <Option value="inline label - always visible" name="qgis2web/popup/PROCESSO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/PROCESSO_MP" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/PROCESSO_SEINFRA" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/PROCESSO_SMS" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/PROCESSO_SMSEG" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/PROJETO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/QUADRA" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/REGIAO" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/RUA" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/SECRETARIA" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/STATUS" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/coordenada_x" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/coordenada_y" type="QString"/>
+      <Option value="hidden field" name="qgis2web/popup/data_inclusao" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/fid" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/outros_processos" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/processo_mp" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/processo_seinfra" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/processo_sms" type="QString"/>
+      <Option value="inline label - visible with data" name="qgis2web/popup/processo_smseg" type="QString"/>
       <Option name="variableNames" type="invalid"/>
       <Option name="variableValues" type="invalid"/>
     </Option>
@@ -418,120 +420,60 @@
         </config>
       </editWidget>
     </field>
-    <field name="NOME" configurationFlags="NoFlag">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
-    <field name="PROJETO" configurationFlags="NoFlag">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
-    <field name="ORCAMENTO" configurationFlags="NoFlag">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
-    <field name="LICITACAO" configurationFlags="NoFlag">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
-    <field name="STATUS" configurationFlags="NoFlag">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
-    <field name="SECRETARIA" configurationFlags="NoFlag">
-      <editWidget type="">
-        <config>
-          <Option/>
-        </config>
-      </editWidget>
-    </field>
   </fieldConfiguration>
   <aliases>
-    <alias name="" field="fid" index="0"/>
-    <alias name="" field="BAIRRO" index="1"/>
-    <alias name="" field="LOGRADOURO" index="2"/>
-    <alias name="" field="CADASTRO_IMOBILIARIO" index="3"/>
-    <alias name="" field="CLASSIFICACAO" index="4"/>
-    <alias name="" field="QUADRA" index="5"/>
-    <alias name="" field="LOTE" index="6"/>
-    <alias name="Processo SEINFRA" field="PROCESSO_SEINFRA" index="7"/>
-    <alias name="Processo SMS" field="PROCESSO_SMS" index="8"/>
-    <alias name="Pocesso MP" field="PROCESSO_MP" index="9"/>
-    <alias name="Processo SMSEG" field="PROCESSO_SMSEG" index="10"/>
-    <alias name="Coordenada Leste (x)" field="COORDENADA_X" index="11"/>
-    <alias name="Coordenada Norte (y)" field="COORDENADA_Y" index="12"/>
-    <alias name="Outos Processos" field="OUTROS_PROCESSOS" index="13"/>
-    <alias name="Data de Inclusão" field="DATA_INCLUSAO" index="14"/>
-    <alias name="" field="REGIAO" index="15"/>
-    <alias name="" field="NOME" index="16"/>
-    <alias name="" field="PROJETO" index="17"/>
-    <alias name="" field="ORCAMENTO" index="18"/>
-    <alias name="" field="LICITACAO" index="19"/>
-    <alias name="" field="STATUS" index="20"/>
-    <alias name="" field="SECRETARIA" index="21"/>
+    <alias field="fid" name="" index="0"/>
+    <alias field="BAIRRO" name="" index="1"/>
+    <alias field="LOGRADOURO" name="" index="2"/>
+    <alias field="CADASTRO_IMOBILIARIO" name="" index="3"/>
+    <alias field="CLASSIFICACAO" name="" index="4"/>
+    <alias field="QUADRA" name="" index="5"/>
+    <alias field="LOTE" name="" index="6"/>
+    <alias field="PROCESSO_SEINFRA" name="Processo SEINFRA" index="7"/>
+    <alias field="PROCESSO_SMS" name="Processo SMS" index="8"/>
+    <alias field="PROCESSO_MP" name="Pocesso MP" index="9"/>
+    <alias field="PROCESSO_SMSEG" name="Processo SMSEG" index="10"/>
+    <alias field="COORDENADA_X" name="Coordenada Leste (x)" index="11"/>
+    <alias field="COORDENADA_Y" name="Coordenada Norte (y)" index="12"/>
+    <alias field="OUTROS_PROCESSOS" name="Outos Processos" index="13"/>
+    <alias field="DATA_INCLUSAO" name="Data de Inclusão" index="14"/>
+    <alias field="REGIAO" name="" index="15"/>
   </aliases>
   <defaults>
-    <default applyOnUpdate="0" expression="" field="fid"/>
-    <default applyOnUpdate="0" expression="" field="BAIRRO"/>
-    <default applyOnUpdate="0" expression="" field="LOGRADOURO"/>
-    <default applyOnUpdate="0" expression="" field="CADASTRO_IMOBILIARIO"/>
-    <default applyOnUpdate="0" expression="" field="CLASSIFICACAO"/>
-    <default applyOnUpdate="0" expression="" field="QUADRA"/>
-    <default applyOnUpdate="0" expression="" field="LOTE"/>
-    <default applyOnUpdate="0" expression="" field="PROCESSO_SEINFRA"/>
-    <default applyOnUpdate="0" expression="" field="PROCESSO_SMS"/>
-    <default applyOnUpdate="0" expression="" field="PROCESSO_MP"/>
-    <default applyOnUpdate="0" expression="" field="PROCESSO_SMSEG"/>
-    <default applyOnUpdate="0" expression="" field="COORDENADA_X"/>
-    <default applyOnUpdate="0" expression="" field="COORDENADA_Y"/>
-    <default applyOnUpdate="0" expression="" field="OUTROS_PROCESSOS"/>
-    <default applyOnUpdate="0" expression="" field="DATA_INCLUSAO"/>
-    <default applyOnUpdate="0" expression="" field="REGIAO"/>
-    <default applyOnUpdate="0" expression="" field="NOME"/>
-    <default applyOnUpdate="0" expression="" field="PROJETO"/>
-    <default applyOnUpdate="0" expression="" field="ORCAMENTO"/>
-    <default applyOnUpdate="0" expression="" field="LICITACAO"/>
-    <default applyOnUpdate="0" expression="" field="STATUS"/>
-    <default applyOnUpdate="0" expression="" field="SECRETARIA"/>
+    <default field="fid" expression="" applyOnUpdate="0"/>
+    <default field="BAIRRO" expression="" applyOnUpdate="0"/>
+    <default field="LOGRADOURO" expression="" applyOnUpdate="0"/>
+    <default field="CADASTRO_IMOBILIARIO" expression="" applyOnUpdate="0"/>
+    <default field="CLASSIFICACAO" expression="" applyOnUpdate="0"/>
+    <default field="QUADRA" expression="" applyOnUpdate="0"/>
+    <default field="LOTE" expression="" applyOnUpdate="0"/>
+    <default field="PROCESSO_SEINFRA" expression="" applyOnUpdate="0"/>
+    <default field="PROCESSO_SMS" expression="" applyOnUpdate="0"/>
+    <default field="PROCESSO_MP" expression="" applyOnUpdate="0"/>
+    <default field="PROCESSO_SMSEG" expression="" applyOnUpdate="0"/>
+    <default field="COORDENADA_X" expression="" applyOnUpdate="0"/>
+    <default field="COORDENADA_Y" expression="" applyOnUpdate="0"/>
+    <default field="OUTROS_PROCESSOS" expression="" applyOnUpdate="0"/>
+    <default field="DATA_INCLUSAO" expression="" applyOnUpdate="0"/>
+    <default field="REGIAO" expression="" applyOnUpdate="0"/>
   </defaults>
   <constraints>
-    <constraint constraints="3" unique_strength="1" field="fid" notnull_strength="1" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="BAIRRO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="LOGRADOURO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="CADASTRO_IMOBILIARIO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="CLASSIFICACAO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="QUADRA" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="LOTE" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="PROCESSO_SEINFRA" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="PROCESSO_SMS" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="PROCESSO_MP" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="PROCESSO_SMSEG" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="COORDENADA_X" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="COORDENADA_Y" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="OUTROS_PROCESSOS" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="DATA_INCLUSAO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="REGIAO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="NOME" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="PROJETO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="ORCAMENTO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="LICITACAO" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="STATUS" notnull_strength="0" exp_strength="0"/>
-    <constraint constraints="0" unique_strength="0" field="SECRETARIA" notnull_strength="0" exp_strength="0"/>
+    <constraint field="fid" constraints="3" notnull_strength="1" exp_strength="0" unique_strength="1"/>
+    <constraint field="BAIRRO" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="LOGRADOURO" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="CADASTRO_IMOBILIARIO" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="CLASSIFICACAO" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="QUADRA" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="LOTE" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="PROCESSO_SEINFRA" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="PROCESSO_SMS" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="PROCESSO_MP" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="PROCESSO_SMSEG" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="COORDENADA_X" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="COORDENADA_Y" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="OUTROS_PROCESSOS" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="DATA_INCLUSAO" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+    <constraint field="REGIAO" constraints="0" notnull_strength="0" exp_strength="0" unique_strength="0"/>
   </constraints>
   <constraintExpressions>
     <constraint field="fid" exp="" desc=""/>
@@ -550,36 +492,30 @@
     <constraint field="OUTROS_PROCESSOS" exp="" desc=""/>
     <constraint field="DATA_INCLUSAO" exp="" desc=""/>
     <constraint field="REGIAO" exp="" desc=""/>
-    <constraint field="NOME" exp="" desc=""/>
-    <constraint field="PROJETO" exp="" desc=""/>
-    <constraint field="ORCAMENTO" exp="" desc=""/>
-    <constraint field="LICITACAO" exp="" desc=""/>
-    <constraint field="STATUS" exp="" desc=""/>
-    <constraint field="SECRETARIA" exp="" desc=""/>
   </constraintExpressions>
   <expressionfields/>
   <attributeactions>
     <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
   </attributeactions>
-  <attributetableconfig sortExpression="&quot;fid&quot;" actionWidgetStyle="dropDown" sortOrder="0">
+  <attributetableconfig actionWidgetStyle="dropDown" sortOrder="0" sortExpression="&quot;fid&quot;">
     <columns>
-      <column name="fid" hidden="0" width="-1" type="field"/>
-      <column name="BAIRRO" hidden="0" width="206" type="field"/>
-      <column name="QUADRA" hidden="0" width="-1" type="field"/>
-      <column name="LOTE" hidden="0" width="-1" type="field"/>
-      <column name="REGIAO" hidden="0" width="-1" type="field"/>
-      <column name="LOGRADOURO" hidden="0" width="-1" type="field"/>
-      <column name="CADASTRO_IMOBILIARIO" hidden="0" width="-1" type="field"/>
-      <column name="CLASSIFICACAO" hidden="0" width="-1" type="field"/>
-      <column name="PROCESSO_SEINFRA" hidden="0" width="170" type="field"/>
-      <column name="PROCESSO_SMS" hidden="0" width="170" type="field"/>
-      <column name="PROCESSO_MP" hidden="0" width="-1" type="field"/>
-      <column name="PROCESSO_SMSEG" hidden="0" width="170" type="field"/>
-      <column name="COORDENADA_X" hidden="0" width="-1" type="field"/>
-      <column name="COORDENADA_Y" hidden="0" width="-1" type="field"/>
-      <column name="OUTROS_PROCESSOS" hidden="0" width="-1" type="field"/>
-      <column name="DATA_INCLUSAO" hidden="0" width="-1" type="field"/>
-      <column hidden="1" width="-1" type="actions"/>
+      <column name="fid" type="field" hidden="0" width="-1"/>
+      <column name="BAIRRO" type="field" hidden="0" width="206"/>
+      <column name="QUADRA" type="field" hidden="0" width="-1"/>
+      <column name="LOTE" type="field" hidden="0" width="-1"/>
+      <column name="REGIAO" type="field" hidden="0" width="-1"/>
+      <column name="LOGRADOURO" type="field" hidden="0" width="-1"/>
+      <column name="CADASTRO_IMOBILIARIO" type="field" hidden="0" width="-1"/>
+      <column name="CLASSIFICACAO" type="field" hidden="0" width="-1"/>
+      <column name="PROCESSO_SEINFRA" type="field" hidden="0" width="170"/>
+      <column name="PROCESSO_SMS" type="field" hidden="0" width="170"/>
+      <column name="PROCESSO_MP" type="field" hidden="0" width="-1"/>
+      <column name="PROCESSO_SMSEG" type="field" hidden="0" width="170"/>
+      <column name="COORDENADA_X" type="field" hidden="0" width="-1"/>
+      <column name="COORDENADA_Y" type="field" hidden="0" width="-1"/>
+      <column name="OUTROS_PROCESSOS" type="field" hidden="0" width="-1"/>
+      <column name="DATA_INCLUSAO" type="field" hidden="0" width="-1"/>
+      <column type="actions" hidden="1" width="-1"/>
     </columns>
   </attributetableconfig>
   <conditionalstyles>
@@ -610,22 +546,22 @@ def my_form_open(diálogo, camada, feição):
   <featformsuppress>0</featformsuppress>
   <editorlayout>generatedlayout</editorlayout>
   <editable>
-    <field name="BAIRRO" editable="1"/>
-    <field name="CADASTRO IMOBILIÁRIO" editable="1"/>
-    <field name="CLASSIFICAÇÃO DO IMÓVEL" editable="1"/>
-    <field name="FREQUÊNCIA DE LIMPEZA" editable="1"/>
-    <field name="LOTE" editable="1"/>
-    <field name="PROCESSO" editable="1"/>
-    <field name="QUADRA" editable="1"/>
-    <field name="RUA" editable="1"/>
-    <field name="coordenada_x" editable="1"/>
-    <field name="coordenada_y" editable="1"/>
-    <field name="fid" editable="1"/>
-    <field name="outros_processos" editable="1"/>
-    <field name="processo_mp" editable="1"/>
-    <field name="processo_seinfra" editable="1"/>
-    <field name="processo_sms" editable="1"/>
-    <field name="processo_smseg" editable="1"/>
+    <field editable="1" name="BAIRRO"/>
+    <field editable="1" name="CADASTRO IMOBILIÁRIO"/>
+    <field editable="1" name="CLASSIFICAÇÃO DO IMÓVEL"/>
+    <field editable="1" name="FREQUÊNCIA DE LIMPEZA"/>
+    <field editable="1" name="LOTE"/>
+    <field editable="1" name="PROCESSO"/>
+    <field editable="1" name="QUADRA"/>
+    <field editable="1" name="RUA"/>
+    <field editable="1" name="coordenada_x"/>
+    <field editable="1" name="coordenada_y"/>
+    <field editable="1" name="fid"/>
+    <field editable="1" name="outros_processos"/>
+    <field editable="1" name="processo_mp"/>
+    <field editable="1" name="processo_seinfra"/>
+    <field editable="1" name="processo_sms"/>
+    <field editable="1" name="processo_smseg"/>
   </editable>
   <labelOnTop>
     <field name="BAIRRO" labelOnTop="0"/>
